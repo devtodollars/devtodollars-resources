@@ -1,6 +1,6 @@
 ---
 title: A Guide to Building Complex Integrations
-description: Hey, I'm Amirali, I am builder, who builds products for customers and myself. I'm sharing some of my experience with building integrations into bigger systems with you guys in this article.
+description: "How to integrate with a large system like Xero: the sync, export, and resync steps, and how to keep both sides from drifting apart."
 image: ./assets/integration.jpeg
 date: 2026-02-13
 authors:
