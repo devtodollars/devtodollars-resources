@@ -47,4 +47,4 @@ We all know how ai can be slopish and at times very spikey. That’s why I write
 
 ### Final Thought
 
-I hope this article came helpful for developers to build a mind frame around building with these systems. Its really fun to play around with these systems as a developer. If you like to work with me, shoot me an [email](mailto:amirali@devtodollars.com), or join our [Discord Community](https://discord.gg/AU6aQczrR9) of builders and build amazing things together. It’s an amazing time to be a builder and hope you all are as excited as I am.
+I hope this article came helpful for developers to build a mind frame around building with these systems. Its really fun to play around with these systems as a developer. If you would rather have the agent built and run for you, that is our [AI agent development](/ai-agent-development/) work. If you like to work with me, shoot me an [email](mailto:amirali@devtodollars.com), or join our [Discord Community](https://discord.gg/AU6aQczrR9) of builders and build amazing things together. It’s an amazing time to be a builder and hope you all are as excited as I am.

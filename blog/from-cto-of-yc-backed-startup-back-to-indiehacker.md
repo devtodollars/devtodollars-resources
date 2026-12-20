@@ -33,3 +33,5 @@ Here are some initiatives I've started in the past month:
 - [Compiled a personal list of startup resources](https://devtodollars.com/blog/resources-for-founders-at-every-stage)
 - [Open-sourced my startup boilerplate code](https://github.com/devtodollars/startup-boilerplate)
 - [Created a discord community of entrepreneurial developers](https://discord.gg/Fw4rxWBTGU)
+
+*Update: DevToDollars now also offers [CTO consulting services](/cto-consulting-services/) for founders and owners who need technical leadership without a full time CTO.*
